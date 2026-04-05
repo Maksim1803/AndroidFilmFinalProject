@@ -36,6 +36,5 @@
         app:layout_constraintBottom_toTopOf="@+id/downMenu"
         android:background="@color/colorYellow" />
 
-
 </androidx.constraintlayout.widget.ConstraintLayout>
 
